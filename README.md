@@ -1,3 +1,5 @@
+
+
 # SZU_Rush_for_Lessons
 
 
@@ -23,7 +25,7 @@ git clone https://github.com/chimaoshu/SZU_Rush_for_Lessons.git
 pip install selenium
 pip install playsound
 ```
-playsound模块可有可无，只是最后抢课成功会叮~~提醒你一下，看代码就知道了。
+playsound模块需要安装，因为代码开头会导入它，出错时会叮~~提醒你一下，看代码就知道了。
 
 然后是selenium的驱动，代码自带的那个驱动是chrome 81.0的。如果无法启动你的chrome，请到官网下载：
 [https://chromedriver.chromium.org/downloads](https://chromedriver.chromium.org/downloads)
